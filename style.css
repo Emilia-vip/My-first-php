@@ -1,0 +1,42 @@
+
+body {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    height: 100vh;            
+    font-family: Arial, sans-serif;
+    background-color: beige;
+}
+
+.container {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;    
+    width: 250px;
+}
+
+button {
+    margin-bottom: 15px;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    background-color: bisque;
+    box-shadow: 0 4px 8px;
+    
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 8px;
+}
+
+h2, h3 {
+    text-align: center;
+
+}
